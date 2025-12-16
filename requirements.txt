@@ -1,0 +1,31 @@
+# Django
+Django==4.2.17
+djangorestframework==3.14.0
+
+# Database
+psycopg2-binary==2.9.9
+dj-database-url==2.1.0
+
+# Async Tasks
+celery==5.3.4
+redis==5.0.1
+
+# API Documentation
+drf-spectacular==0.27.0
+
+# Authentication
+djangorestframework-simplejwt==5.3.1
+
+# Utils
+python-dotenv==1.0.0
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+factory-boy==3.3.0
+
+# Linting
+flake8==6.1.0
+black==23.12.1
+isort==5.13.2
